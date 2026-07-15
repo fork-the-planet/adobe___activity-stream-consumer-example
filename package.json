@@ -11,8 +11,8 @@
   "author": "igrant@adobe.com",
   "license": "MIT",
   "dependencies": {
-    "express": "^4.17.1",
-    "pm2": "^5.1.2",
+    "express": "^4.22.0",
+    "pm2": "^7.0.0",
     "winston": "^3.3.3"
   }
 }
